@@ -1,0 +1,31 @@
+# 📊 Power BI Sales Dashboard
+
+## 🔹 Overview
+
+This project is a Power BI dashboard analyzing sales data.
+
+## 🔹 Tools Used
+
+* Power BI
+* Data Visualization
+
+## 🔹 Features
+
+* Total Sales KPI
+* Sales by City
+* Sales by Product
+* Interactive Slicers (City, Product)
+
+## 🔹 Insights
+
+* Mumbai has the highest sales
+* Laptop is the top-selling product
+* Pune has lower sales
+
+## 🔹 Dashboard Preview
+
+(Add screenshot here)
+
+## 🔹 File
+
+* sales_dashboard.pbix
